@@ -1,0 +1,11 @@
+# артефакты сборки PGXS
+*.o
+*.so
+*.bc
+*.d
+
+# вывод pg_regress
+results/
+regression.diffs
+regression.out
+log/
