@@ -11,6 +11,11 @@ LANGUAGE plpgsql
 AS
 $$
 BEGIN
-    RETURN 1
-END
-$$
+    RETURN 1;
+END;
+$$;
+
+CREATE FUNCTION my_two ()
+RETURNS INT
+AS 'MODULE_PATHNAME', 'my_get_two'
+LANGUAGE C;

@@ -6,6 +6,20 @@ SELECT * FROM my_first_extension_table;
 (1 row)
 
 DROP EXTENSION my_first_extension;
+CREATE EXTENSION my_first_extension;
+SELECT my_two();
+ my_two 
+--------
+      2
+(1 row)
+
+SELECT my_one();
+ my_one 
+--------
+      1
+(1 row)
+
+DROP EXTENSION my_first_extension;
 -- There should be no my_first_extension_table anymore
 SELECT * FROM my_first_extension_table;
 ERROR:  relation "my_first_extension_table" does not exist
