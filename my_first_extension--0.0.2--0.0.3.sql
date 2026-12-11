@@ -2,3 +2,16 @@ CREATE FUNCTION my_two ()
 RETURNS INT
 AS 'MODULE_PATHNAME', 'my_get_two'
 LANGUAGE C;
+
+CREATE FUNCTION warn_me (int)
+RETURNS INT
+AS 'MODULE_PATHNAME', 'warn_me'
+LANGUAGE C;
+
+CREATE FUNCTION my_factorial (int)
+RETURNS INT
+AS 'MODULE_PATHNAME', 'my_factorial'
+LANGUAGE C;
+
+
+
